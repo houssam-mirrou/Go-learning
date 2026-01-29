@@ -71,21 +71,21 @@
 // 	// 	fmt.Println("Error parsing JSON:", car_err)
 // 	// 	return
 // 	// } else {
-// 	// 	fmt.Printf("%s\n", character.Status())
-// 	// }
+// 	fmt.Printf("%s\n", character.Status())
+// }
 
-// 	file, err := os.OpenFile("text.txt", os.O_RDWR|os.O_CREATE, 0644)
+// file, err := os.OpenFile("text.txt", os.O_RDWR|os.O_CREATE, 0644)
 
+// if err != nil {
+// 	fmt.Println("Error while loading the file", err)
+// 	return
+// } else {
+// 	_, err = file.Write([]byte("Go is powering my judge system."))
 // 	if err != nil {
-// 		fmt.Println("Error while loading the file", err)
+// 		fmt.Println("Write error:", err)
 // 		return
-// 	} else {
-// 		_, err = file.Write([]byte("Go is powering my judge system."))
-// 		if err != nil {
-// 			fmt.Println("Write error:", err)
-// 			return
-// 		}
 // 	}
+// }
 
 // 	defer file.Close()
 // }
