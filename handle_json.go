@@ -66,11 +66,12 @@
 // 	// }
 
 // 	// var character Character
-// 	// car_err := json.Unmarshal([]byte(character_data), &character)
-// 	// if car_err != nil {
-// 	// 	fmt.Println("Error parsing JSON:", car_err)
-// 	// 	return
-// 	// } else {
+
+// 	car_err := json.Unmarshal([]byte(character_data), &character)
+// 	if car_err != nil {
+// 		fmt.Println("Error parsing JSON:", car_err)
+// 		return
+// 	} else {
 // 	fmt.Printf("%s\n", character.Status())
 // }
 
